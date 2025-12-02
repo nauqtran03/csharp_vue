@@ -1,0 +1,12 @@
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Core.deps.json
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Core.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Core.pdb
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Core.AssemblyInfoInputs.cache
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Core.AssemblyInfo.cs
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Core.csproj.CoreCompileInputs.cache
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Core.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\refint\MISA.AssetManagement.Fresher.Core.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Core.pdb
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\ref\MISA.AssetManagement.Fresher.Core.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Core\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Core.csproj.AssemblyReference.cache

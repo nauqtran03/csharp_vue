@@ -1,0 +1,15 @@
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.deps.json
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.pdb
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Core.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\bin\Debug\net8.0\MISA.AssetManagement.Fresher.Core.pdb
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.csproj.AssemblyReference.cache
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.AssemblyInfoInputs.cache
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.AssemblyInfo.cs
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.csproj.CoreCompileInputs.cache
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.Ass.319C4A49.Up2Date
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\refint\MISA.AssetManagement.Fresher.Infrastructure.dll
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\MISA.AssetManagement.Fresher.Infrastructure.pdb
+D:\2.PROJECT\13.Misa_Project\Misa_Fresher_BE\MISA.AssetManagement.Fresher\MISA.AssetManagement.Fresher.Infrastructure\obj\Debug\net8.0\ref\MISA.AssetManagement.Fresher.Infrastructure.dll

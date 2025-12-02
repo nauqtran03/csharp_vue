@@ -1,0 +1,464 @@
+[
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Get",
+    "RelativePath": "api/Assets",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Post",
+    "RelativePath": "api/Assets",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "MISA.AssetManagement.Fresher.Core.Entities.Asset",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/Assets/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "mode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Put",
+    "RelativePath": "api/Assets/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "MISA.AssetManagement.Fresher.Core.Entities.Asset",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Assets/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetByCode",
+    "RelativePath": "api/Assets/by-code/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "CheckExistCode",
+    "RelativePath": "api/Assets/checkexistcode/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "DeleteMultiple",
+    "RelativePath": "api/Assets/delete-multiple",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ids",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.AssetsController",
+    "Method": "GetList",
+    "RelativePath": "api/Assets/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "p_query",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "p_department_name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "p_asset_type_name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "p_page_number",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "p_page_size",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Asset, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetNewCode",
+    "RelativePath": "api/Assets/new-code",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Get",
+    "RelativePath": "api/AssetTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Post",
+    "RelativePath": "api/AssetTypes",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "MISA.AssetManagement.Fresher.Core.Entities.AssetType",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/AssetTypes/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "mode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Put",
+    "RelativePath": "api/AssetTypes/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "MISA.AssetManagement.Fresher.Core.Entities.AssetType",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/AssetTypes/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetByCode",
+    "RelativePath": "api/AssetTypes/by-code/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "CheckExistCode",
+    "RelativePath": "api/AssetTypes/checkexistcode/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "DeleteMultiple",
+    "RelativePath": "api/AssetTypes/delete-multiple",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ids",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.AssetType, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetNewCode",
+    "RelativePath": "api/AssetTypes/new-code",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Get",
+    "RelativePath": "api/Departments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Post",
+    "RelativePath": "api/Departments",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "MISA.AssetManagement.Fresher.Core.Entities.Department",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/Departments/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "mode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Put",
+    "RelativePath": "api/Departments/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entity",
+        "Type": "MISA.AssetManagement.Fresher.Core.Entities.Department",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Departments/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetByCode",
+    "RelativePath": "api/Departments/by-code/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "CheckExistCode",
+    "RelativePath": "api/Departments/checkexistcode/{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "DeleteMultiple",
+    "RelativePath": "api/Departments/delete-multiple",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ids",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISA.AssetManagement.Fresher.API.Controllers.BasesController\u00601[[MISA.AssetManagement.Fresher.Core.Entities.Department, MISA.AssetManagement.Fresher.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetNewCode",
+    "RelativePath": "api/Departments/new-code",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

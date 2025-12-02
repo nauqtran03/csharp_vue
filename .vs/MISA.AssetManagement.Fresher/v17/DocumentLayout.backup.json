@@ -1,0 +1,671 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.api\\controllers\\basescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|solutionrelative:misa.assetmanagement.fresher.api\\controllers\\basescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.infrastructure\\repositories\\baserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|solutionrelative:misa.assetmanagement.fresher.infrastructure\\repositories\\baserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\services\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\services\\assetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\entities\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\entities\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.infrastructure\\repositories\\assetrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|solutionrelative:misa.assetmanagement.fresher.infrastructure\\repositories\\assetrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\repository\\ibaserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\repository\\ibaserepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\dtos\\response\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\dtos\\response\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.api\\controllers\\assetscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|solutionrelative:misa.assetmanagement.fresher.api\\controllers\\assetscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\dtos\\asset\\assetlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\dtos\\asset\\assetlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\service\\iassetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\service\\iassetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\service\\iassettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\service\\iassettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\service\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\service\\ibaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\service\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\service\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\repository\\iassettyperepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\repository\\iassettyperepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\exception\\validateexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\exception\\validateexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\repository\\iassetrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\repository\\iassetrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\exception\\validateexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\exception\\validateexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\exception\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\exception\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\dtos\\asset\\assetpagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\dtos\\asset\\assetpagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|solutionrelative:misa.assetmanagement.fresher.api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\misaatribute\\columnnameattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\misaatribute\\columnnameattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.infrastructure\\repositories\\assettyperepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|solutionrelative:misa.assetmanagement.fresher.infrastructure\\repositories\\assettyperepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.api\\controllers\\assettypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|solutionrelative:misa.assetmanagement.fresher.api\\controllers\\assettypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\entities\\assettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\entities\\assettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\entities\\commoninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\entities\\commoninfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|solutionrelative:misa.assetmanagement.fresher.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\misaatribute\\notemptyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\misaatribute\\notemptyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\misaatribute\\primarykeyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\misaatribute\\primarykeyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\services\\assettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\services\\assettypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\interfaces\\repository\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\interfaces\\repository\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.infrastructure\\repositories\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2C4A08-68E2-4A44-8276-F3187621DB50}|MISA.AssetManagement.Fresher.Infrastructure\\MISA.AssetManagement.Fresher.Infrastructure.csproj|solutionrelative:misa.assetmanagement.fresher.infrastructure\\repositories\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\misaatribute\\uniqueattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\misaatribute\\uniqueattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\misaatribute\\tablenameattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\misaatribute\\tablenameattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9991A607-7EEC-4E8B-8755-15C3A7D051EF}|MISA.AssetManagement.Fresher.API\\MISA.AssetManagement.Fresher.API.csproj|solutionrelative:misa.assetmanagement.fresher.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\misa.assetmanagement.fresher.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\misa.assetmanagement.fresher.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|d:\\2.project\\13.misa_project\\misa_fresher_be\\misa.assetmanagement.fresher\\misa.assetmanagement.fresher.core\\misaatribute\\prefixattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21D8A71-6FCD-4CDB-AB6D-E13BE93FA6E2}|MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj|solutionrelative:misa.assetmanagement.fresher.core\\misaatribute\\prefixattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssetService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\AssetService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Services\\AssetService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\AssetService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Services\\AssetService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAApwFUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:54:07.19Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssetRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetRepo.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAuwKgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:37:46.808Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasesController.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\BasesController.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.API\\Controllers\\BasesController.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\BasesController.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.API\\Controllers\\BasesController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAvwIoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:57:18.3Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\BaseRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\BaseRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\BaseRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\BaseRepo.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAvwDkBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:38:47.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAssetService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIAwwC4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:00:42.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\BaseService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Services\\BaseService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\BaseService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Services\\BaseService.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAIA9wIkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:37:07.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AssetsController.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\AssetsController.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.API\\Controllers\\AssetsController.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\AssetsController.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.API\\Controllers\\AssetsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:56:19.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IBaseRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IBaseRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IBaseRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IBaseRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IBaseRepo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAewBsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:21:01.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Asset.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\Asset.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Entities\\Asset.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\Asset.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Entities\\Asset.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:29:13.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssetListItemDto.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetListItemDto.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetListItemDto.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetListItemDto.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetListItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T18:23:41.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServiceResponse.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\DTOs\\Response\\ServiceResponse.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\DTOs\\Response\\ServiceResponse.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\DTOs\\Response\\ServiceResponse.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\DTOs\\Response\\ServiceResponse.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:59:07.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IAssetTypeService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetTypeService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetTypeService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetTypeService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IAssetTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:21:55.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBaseService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IBaseService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IBaseService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IBaseService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IBaseService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAtwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:39:44.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IDepartmentService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IDepartmentService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Service\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:23:35.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAssetTypeRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetTypeRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetTypeRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetTypeRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetTypeRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:20:31.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ValidateExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Exception\\ValidateExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Exception\\ValidateExceptionMiddleware.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Exception\\ValidateExceptionMiddleware.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Exception\\ValidateExceptionMiddleware.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAASwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T11:39:10.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAssetRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IAssetRepo.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:20:08.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ValidateException.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Exception\\ValidateException.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Exception\\ValidateException.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Exception\\ValidateException.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Exception\\ValidateException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:18:47.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Exception\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Exception\\NotFoundException.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Exception\\NotFoundException.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Exception\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:18:44.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AssetPagedResult.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetPagedResult.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetPagedResult.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetPagedResult.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\DTOs\\Asset\\AssetPagedResult.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAWwC8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T16:43:41.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.API\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.API\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:57:01.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ColumnNameAttribute.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\ColumnNameAttribute.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\ColumnNameAttribute.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\ColumnNameAttribute.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\ColumnNameAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:19:39.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AssetTypeRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetTypeRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetTypeRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetTypeRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\AssetTypeRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:38:07.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AssetTypesController.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\AssetTypesController.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.API\\Controllers\\AssetTypesController.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Controllers\\AssetTypesController.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.API\\Controllers\\AssetTypesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:56:38.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AssetType.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\AssetType.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Entities\\AssetType.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\AssetType.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Entities\\AssetType.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwC0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:10:48.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CommonInfo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\CommonInfo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Entities\\CommonInfo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\CommonInfo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Entities\\CommonInfo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:30:11.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Program.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.API\\Program.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\Program.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.API\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T16:42:50.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Entities\\Department.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Entities\\Department.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Entities\\Department.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:45:19.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NotEmptyAttribute.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\NotEmptyAttribute.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\NotEmptyAttribute.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\NotEmptyAttribute.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\NotEmptyAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:16:03.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PrimaryKeyAttribute.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrimaryKeyAttribute.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrimaryKeyAttribute.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrimaryKeyAttribute.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrimaryKeyAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T18:27:42.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Services\\DepartmentService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:36:56.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AssetTypeService.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\AssetTypeService.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Services\\AssetTypeService.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Services\\AssetTypeService.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Services\\AssetTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T17:36:45.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IDepartmentRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IDepartmentRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IDepartmentRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IDepartmentRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\Interfaces\\Repository\\IDepartmentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:20:48.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DepartmentRepo.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\DepartmentRepo.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\DepartmentRepo.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\DepartmentRepo.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Infrastructure\\Repositories\\DepartmentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T08:38:19.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UniqueAttribute.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\UniqueAttribute.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\UniqueAttribute.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\UniqueAttribute.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\UniqueAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:28:39.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TableNameAttribute.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\TableNameAttribute.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\TableNameAttribute.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\TableNameAttribute.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\TableNameAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:21:15.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\appsettings.json",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.API\\appsettings.json",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.API\\appsettings.json",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T09:11:40.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MISA.AssetManagement.Fresher.Core.csproj",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\MISA.AssetManagement.Fresher.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T11:47:41.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PrefixAttribute.cs",
+              "DocumentMoniker": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrefixAttribute.cs",
+              "RelativeDocumentMoniker": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrefixAttribute.cs",
+              "ToolTip": "D:\\2.PROJECT\\13.Misa_Project\\Misa_Fresher_BE\\MISA.AssetManagement.Fresher\\MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrefixAttribute.cs",
+              "RelativeToolTip": "MISA.AssetManagement.Fresher.Core\\MISAAtribute\\PrefixAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:22:45.932Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
